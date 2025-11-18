@@ -1,0 +1,15 @@
+1) Create an fast api app
+command: uv init
+
+2) Create a Virtual Environment
+
+command: uv venv
+and after these activate the venv
+
+3) Now write code in main.py
+
+4) Install all the dependency using command:
+uv add -r requirements.txt
+
+4) Run the application:
+command: fastapi dev main.py
